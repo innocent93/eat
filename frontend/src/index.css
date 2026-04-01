@@ -1,0 +1,45 @@
+@font-face {
+    font-family: 'Matter';
+    src: url('../src/assets/Matter/Matter-Regular.ttf');
+    font-weight: 600;
+}
+:root {
+    --primary-color:  #047aed;
+    --secondary-color: #1c3fa8;
+    --dark-color:#002240;
+    --light-color:#f4f4f4;
+    --error-color: #d9534f;
+    --success-color: #5cb85c;
+}
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Matter;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+
+}
+a{
+  text-decoration: none;
+  color: inherit;
+}
+
+.app {
+  width: 100%;
+  padding: 20px;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
